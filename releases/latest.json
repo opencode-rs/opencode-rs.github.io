@@ -1,0 +1,16 @@
+{
+  "version": "2.6.3-rs.2",
+  "tag": "v2.6.3-rs.2",
+  "release_url": "https://github.com/Mohak-Singhal/opencode-rust/releases/tag/v2.6.3-rs.2",
+  "sha256": {
+    "darwin-arm64": "54629ed04ebeb4e43bd384fe0e753828fc173d9edc155d2a0693777b65f69277",
+    "linux-x64": "0e50c8a770da286f28bd1d914b9fec41cd4b8e8b079441730b7de443c745f6b7"
+  },
+  "signature_verified": true,
+  "channels_verified": {
+    "github_release": true,
+    "npm": false,
+    "bun": false,
+    "homebrew_tap": true
+  }
+}
