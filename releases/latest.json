@@ -1,11 +1,11 @@
 {
-  "version": "2.6.3-rs.4",
-  "tag": "v2.6.3-rs.4",
-  "release_url": "https://github.com/Mohak-Singhal/opencode-rust/releases/tag/v2.6.3-rs.4",
+  "version": "2.6.7-rs.1",
+  "tag": "v2.6.7-rs.1",
+  "release_url": "https://github.com/Mohak-Singhal/opencode-rust/releases/tag/v2.6.7-rs.1",
   "sha256": {
-    "darwin-arm64": "f78c4e5ab3ca8deb37c9a91e2a83422370c2a4d435d337ba4512a5f7e1420fae",
-    "linux-x64": "c143ab83f8ef9eedcc60bf475cc1a18ee98c38b8acca17da5324778ca6f4c23d",
-    "windows-x64": "dfe05b6a0ac3e60decad03455194f2a8a4542e35c8afc97554749b6558c574e9"
+    "darwin-arm64": "e60e4d3a7f6d16f45e89e276e7bef42624a26f2e8654e9dd1feebb2a89d4f7a8",
+    "linux-x64": "580537e1ab07bcb9c0e0b8ca6d4066208d5ffbd047186a9e9395783b66a51f74",
+    "windows-x64": "d4db834ae63680647d460daba5bcca02c152fe626c2293b5a85582a4647daa4d"
   },
   "signature_verified": true,
   "channels_verified": {
